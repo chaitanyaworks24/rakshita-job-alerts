@@ -1,7 +1,7 @@
 {
  "day": {
   "date": "2026-11-29",
-  "runs": 1,
+  "runs": 2,
   "sent": 4
  },
  "sources": {
@@ -9,49 +9,49 @@
    "alerted": false,
    "fail_streak": 0,
    "last_error": null,
-   "last_ok": "2026-11-29T03:04:33.235586+00:00"
+   "last_ok": "2026-11-29T13:28:19.642531+00:00"
   },
   "hirist": {
    "alerted": false,
    "fail_streak": 0,
    "last_error": null,
-   "last_ok": "2026-11-29T03:04:33.235586+00:00"
+   "last_ok": "2026-11-29T13:28:19.642531+00:00"
   },
   "indeed": {
    "alerted": false,
    "fail_streak": 0,
    "last_error": null,
-   "last_ok": "2026-11-29T03:04:33.235586+00:00"
+   "last_ok": "2026-11-29T13:28:19.642531+00:00"
   },
   "lever": {
    "alerted": false,
    "fail_streak": 0,
    "last_error": null,
-   "last_ok": "2026-11-29T03:04:33.235586+00:00"
+   "last_ok": "2026-11-29T13:28:19.642531+00:00"
   },
   "linkedin": {
    "alerted": false,
    "fail_streak": 0,
    "last_error": null,
-   "last_ok": "2026-11-29T03:04:33.235586+00:00"
+   "last_ok": "2026-11-29T13:28:19.642531+00:00"
   },
   "naukri": {
    "alerted": false,
    "fail_streak": 0,
    "last_error": null,
-   "last_ok": "2026-11-29T03:04:33.235586+00:00"
+   "last_ok": "2026-11-29T13:28:19.642531+00:00"
   },
   "smartrecruiters": {
    "alerted": false,
    "fail_streak": 0,
    "last_error": null,
-   "last_ok": "2026-11-29T03:04:33.235586+00:00"
+   "last_ok": "2026-11-29T13:28:19.642531+00:00"
   },
   "workday": {
    "alerted": false,
    "fail_streak": 0,
    "last_error": null,
-   "last_ok": "2026-11-29T03:04:33.235586+00:00"
+   "last_ok": "2026-11-29T13:28:19.642531+00:00"
   }
  }
 }
